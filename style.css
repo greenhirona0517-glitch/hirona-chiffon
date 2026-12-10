@@ -301,3 +301,5 @@ section.hero { padding-block: 2.4rem calc(clamp(2.6rem, 7vw, 6rem) + 3rem); back
 .hero .cta-link { color: var(--paper); text-underline-offset: 4px; }
 
 @media (min-width: 760px) { #contents .steps { grid-template-columns: repeat(2, 1fr); } }
+
+#contents .step h3 { font-size: 1rem; letter-spacing: .04em; }
